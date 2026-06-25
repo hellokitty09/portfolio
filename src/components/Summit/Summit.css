@@ -1,0 +1,107 @@
+.summit-container {
+  background: linear-gradient(to top, #1a2a6c, #b21f1f, #fdbb2d);
+  color: white;
+  min-height: 150vh;
+}
+
+.summit-container .chapter-title {
+  background: linear-gradient(to right, #FFF, #fdbb2d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.summit-container .chapter-narration {
+  color: #FFF;
+}
+
+.mountain-scene {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  margin-top: 50px;
+  overflow: hidden;
+}
+
+.summit-sun {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, #fff 0%, #fdbb2d 50%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.5;
+  box-shadow: 0 0 100px #fdbb2d;
+  z-index: 1;
+}
+
+.mountain-base {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150vw;
+  height: 100vh;
+  background: #2C3E50;
+  clip-path: polygon(0 100%, 50% 30%, 100% 100%);
+  z-index: 2;
+}
+
+.mountain-peak {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150vw;
+  height: 100vh;
+  background: #ECF0F1;
+  clip-path: polygon(40% 50%, 50% 30%, 60% 50%, 55% 55%, 45% 55%);
+  z-index: 3;
+}
+
+.achievement-flag {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: flex-end;
+  transform-origin: bottom center;
+}
+
+.flag-pole {
+  width: 4px;
+  height: 40px;
+  background: #7F8C8D;
+  border-radius: 2px;
+}
+
+.flag-fabric {
+  font-size: 2rem;
+  margin-left: -10px;
+  margin-bottom: 20px;
+  animation: wiggle 2s infinite ease-in-out;
+}
+
+.flag-text {
+  background: rgba(255,255,255,0.9);
+  color: #2C3E50;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-family: var(--font-display);
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  white-space: nowrap;
+}
+
+.climber {
+  position: absolute;
+  bottom: 0;
+  left: 48%;
+  font-size: 2.5rem;
+  z-index: 5;
+  filter: drop-shadow(0 5px 5px rgba(0,0,0,0.5));
+  animation: wiggle 1s infinite alternate;
+}

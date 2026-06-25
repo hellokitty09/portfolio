@@ -1,0 +1,16 @@
+.amplifier-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5; /* Keep it behind text, but above background elements */
+  pointer-events: none; /* Let clicks pass through to text */
+  opacity: 1;
+}
+
+.amplifier-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
